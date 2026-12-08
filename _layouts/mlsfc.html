@@ -16,6 +16,11 @@ layout: default
 <div class="page-with-sidebar" style="margin-top:20px;">
 <div class="side-main">
 <div class="section">
+  {% if page.rankLinks and page.rankLinks.size > 0 %}
+  <div class="hub-section"><h2>순위·금액대별로 보기</h2><div class="hub-chips">
+    {% for l in page.rankLinks %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }} <b>{{ l.count }}</b></a>{% endfor %}
+  </div></div>
+  {% endif %}
   <div class="filter-bar">
     <input type="text" class="filter-input" id="brandFilter" placeholder="🔍 브랜드명으로 찾기 (예: 메가커피, 이디야...)">
   </div>
