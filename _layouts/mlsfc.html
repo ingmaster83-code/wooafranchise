@@ -21,6 +21,7 @@ layout: default
     {% for l in page.rankLinks %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }} <b>{{ l.count }}</b></a>{% endfor %}
   </div></div>
   {% endif %}
+  {% if page.vsUrl %}<p style="margin:0 0 14px;font-size:.92rem;"><a href="{{ page.vsUrl }}">{{ page.mlsfc }} 브랜드 두 곳 나란히 비교하기 →</a></p>{% endif %}
   <div class="filter-bar">
     <input type="text" class="filter-input" id="brandFilter" placeholder="🔍 브랜드명으로 찾기 (예: 메가커피, 이디야...)">
   </div>

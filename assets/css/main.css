@@ -207,3 +207,6 @@ a.hub-chip:hover{border-color:var(--primary,#16A34A);color:var(--primary,#16A34A
 .hub-table th,.hub-table td{padding:9px 12px;border-bottom:1px solid #F3F4F6;text-align:left;vertical-align:top;}
 .hub-table th{background:#F9FAFB;font-weight:700;color:#374151;white-space:nowrap;}
 .hub-table a{color:inherit;font-weight:600;}
+.hub-table.is-pair{min-width:0;table-layout:fixed;word-break:keep-all;overflow-wrap:anywhere;}
+.hub-table.is-pair th{white-space:normal;}
+.hub-table.is-pair th:first-child,.hub-table.is-pair td:first-child{width:28%;color:#6B7280;}

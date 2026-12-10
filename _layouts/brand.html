@@ -103,6 +103,11 @@ layout: default
     {% for l in page.rankLinks %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }} <b>{{ l.count }}</b></a>{% endfor %}
   </div></div>
   {% endif %}
+  {% if page.vsLinks and page.vsLinks.size > 0 %}
+  <div class="hub-section"><h2>{{ page.brandNm }} 다른 브랜드와 비교</h2><div class="hub-chips">
+    {% for l in page.vsLinks %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }}</a>{% endfor %}
+  </div></div>
+  {% endif %}
   {% include xlinks.html %}
   {% include startup_support.html %}
 
